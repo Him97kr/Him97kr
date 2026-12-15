@@ -14,6 +14,8 @@
 
 I build **data-driven web applications** with a focus on interactive visualisation, clean architecture, and real-world API integration and, more recently, **AI agents** that sit on top of that data. Currently based in India, open to frontend and full-stack opportunities worldwide.
 
+> **One country-data API, three products: a D3 dashboard, a Chrome extension, and an AI agent — all live and public.**
+
 ---
 
 ## Featured Projects
@@ -25,17 +27,10 @@ Country intelligence dashboard with 5 D3 chart types — choropleth map, treemap
 
 ---
 
-### [GeoPilot](https://github.com/Him97kr/GeoPilot) &nbsp;·&nbsp; [API docs](https://geopilot-6gim.onrender.com/docs)
+### [GeoPilot](https://geopilot-6gim.onrender.com/docs) &nbsp;·&nbsp; [Repo](https://github.com/Him97kr/GeoPilot)
 > Python · Google ADK · Gemini (free tier) · FastAPI · SSE streaming · Docker · Render
 
 AI agent for trip planning, world-health research and questions about GeoQuery data — built on Google ADK using only a free-tier LLM. A router agent delegates to trip-planner, health-researcher and data-analyst agents with 13 tools over the GeoQuery GraphQL API, WHO outbreak news, PubMed, GenBank and DDBJ, so it can suggest *possible causes of an outbreak* from recent research and sequence data. Built for the free tier: per-tool TTL caching, compact tool outputs, rate limiting, model-error fallback and token-by-token streaming over SSE. Integrated into the GeoQuery Dashboard and the GeoVitals extension.
-
----
-
-### [GeoQuery API](https://geoquery.onrender.com/playground) &nbsp;·&nbsp; [Repo](https://github.com/Him97kr/geoquery)
-> Go · GraphQL · graph-gophers/graphql-go · Render
-
-GraphQL API in Go serving country demographics, COVID-19 statistics, and WHO outbreak news. No API key required. ISO alpha3 code matching for reliable cross-API lookups. Deployed on Render with an interactive GraphiQL playground.
 
 ---
 
@@ -43,6 +38,13 @@ GraphQL API in Go serving country demographics, COVID-19 statistics, and WHO out
 > Vanilla JS · Webpack 5 · Manifest V3 · Chrome Side Panel API · REST Countries · disease.sh · WHO API · Google News RSS · GeoPilot
 
 Published Chrome extension that detects country names on any webpage and shows a hover tooltip with demographics, visa requirements, live currency rates, COVID-19 statistics, WHO disease outbreak alerts, and latest news. v1.2.0 adds the **GeoPilot AI assistant** in Chrome's side panel — one-click trip briefs, health risk and outbreak-cause analysis for the country you are hovering, with answers streamed by a background service worker. 30-minute API cache.
+
+---
+
+### [GeoQuery API](https://geoquery.onrender.com/playground) &nbsp;·&nbsp; [Repo](https://github.com/Him97kr/geoquery)
+> Go · GraphQL · graph-gophers/graphql-go · Render
+
+GraphQL API in Go serving country demographics, COVID-19 statistics, and WHO outbreak news. No API key required. ISO alpha3 code matching for reliable cross-API lookups. Deployed on Render with an interactive GraphiQL playground.
 
 ---
 
